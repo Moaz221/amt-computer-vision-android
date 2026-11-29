@@ -18,7 +18,7 @@ class DetectionScreenSnapshotTest {
 
     @Test
     fun standby() {
-        paparazzi.snapshot { AppTheme { DetectionScreen(DetectionState(), {}, {}, {}, {}) } }
+        paparazzi.snapshot { AppTheme { DetectionScreen(DetectionState(), {}, {}, {}, {}, {}) } }
     }
 
     @Test
@@ -30,7 +30,7 @@ class DetectionScreenSnapshotTest {
             Detection("no mask", 1, 0.67f, w * 0.6f, h * 0.3f, w * 0.95f, h * 0.85f)
         )
         paparazzi.snapshot {
-            AppTheme { DetectionScreen(DetectionState(bitmap = bmp, detections = dets, status = "2 OBJECT(S) FOUND (DEMO BOXES)"), {}, {}, {}, {}) }
+            AppTheme { DetectionScreen(DetectionState(bitmap = bmp, detections = dets, status = "2 OBJECT(S) FOUND (DEMO BOXES)"), {}, {}, {}, {}, {}) }
         }
     }
 }

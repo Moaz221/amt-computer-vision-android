@@ -104,6 +104,7 @@ class ModelRegistry(private val context: Context) {
      * A "logits" model is softmaxed here; a "softmax" model is returned as-is,
      * because softmaxing probabilities again flattens every score toward 1/N.
      */
+    @Synchronized
     fun classify(modelName: String, bitmap: Bitmap): FloatArray {
         val spec = spec(modelName)
         val assets = context.assets.list("models")?.toSet() ?: emptySet()

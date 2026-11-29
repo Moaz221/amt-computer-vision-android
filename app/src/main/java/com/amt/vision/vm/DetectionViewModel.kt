@@ -69,6 +69,7 @@ class DetectionViewModel(app: Application) : AndroidViewModel(app) {
             _state.update { it.copy(status = "NO IMAGE LOADED") }
             return
         }
+        if (_state.value.running) return
         viewModelScope.launch(Dispatchers.Default) { runDetection(bmp) }
     }
 

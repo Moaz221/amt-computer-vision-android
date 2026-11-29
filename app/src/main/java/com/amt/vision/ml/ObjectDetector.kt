@@ -35,6 +35,7 @@ class ObjectDetector(private val context: Context) {
     fun isReady(): Boolean =
         classes.isNotEmpty() && (context.assets.list(DIR)?.contains(MODEL_FILE) == true)
 
+    @Synchronized
     fun detect(bitmap: Bitmap, conf: Float = 0.25f): List<Detection> {
         if (!isReady()) throw ModelNotReadyException(MODEL_FILE)
         val interp = interpreter ?: run {

@@ -69,6 +69,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun onToggleCanny() {
         val current = _state.value
+        if (current.predicting) return
         val src = current.bitmap
         if (src == null) {
             _state.update { it.copy(status = "NO IMAGE LOADED") }
