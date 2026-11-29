@@ -98,7 +98,7 @@ private fun TopBar(onAbout: () -> Unit, onDetect: () -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(
-                "MOAZ COMPUTER VISION",
+                "REPLICANT VISION",
                 fontFamily = FontFamily.Monospace,
                 fontWeight = FontWeight.Bold,
                 fontSize = 20.sp,

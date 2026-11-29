@@ -79,7 +79,7 @@ fun AboutScreen(onBack: () -> Unit) {
         ) {
             AboutSection(
                 "WHAT IT DOES",
-                "MOAZ Computer Vision looks at a photo and tells you, fully on-device:\n" +
+                "Replicant Vision looks at a photo and tells you, fully on-device:\n" +
                     "- its PHOTO CATEGORY, the six classes of the course project (buildings, forest, glacier, " +
                     "mountain, sea, street) with a confidence score, and\n" +
                     "- the OBJECT it sees (top 3 of the 1000 ImageNet classes: animals, vehicles, food, objects...).\n" +

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the MOAZ Computer Vision launcher icon (original artwork, no external assets).
+"""Generate the Replicant Vision launcher icon (original artwork, no external assets).
 
 Calm deep-blue gradient with an eye + camera focus brackets: what the app does is
 on-device computer vision. Writes legacy mipmap PNGs, an adaptive-icon
